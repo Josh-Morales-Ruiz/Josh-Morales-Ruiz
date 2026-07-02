@@ -6,9 +6,8 @@
 </div>
 
 ## About me
-- 💻 Multiplatform Developer
-- 🚀 I do some 3D using blender
-- 🙉 Fucking love programming
+- 💻 Software Developer Wannabe
+- 🚀 I make some 3D art on blender
 - 🤖 Programming languages: Kotlin, C#, JavaScript, TypeScript and Python
 
 # Projects 💼
