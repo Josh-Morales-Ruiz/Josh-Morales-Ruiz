@@ -8,7 +8,8 @@
 ## About me
 - 💻 Software Developer Wannabe
 - 🚀 I make some 3D art on blender
-- 🤖 Programming languages: Kotlin, C#, JavaScript, TypeScript and Python
+- 🤖 Programming languages: Kotlin, Dart + Flutter and Python
+- 🐒 Wish i knew c#, JavaScript, TypeScript.
 
 # Projects 💼
 
