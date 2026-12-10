@@ -20,7 +20,7 @@ I'm a full-stack developer who likes building complex and educational things.
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Josh-Morales-Ruiz/Josh-Morales-Ruiz/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Josh-Morales-Ruiz/Josh-Morales-Ruiz/output/github-snake.svg">
-  <img alt="github contribution snake" src="https://raw.githubusercontent.com/Josh-Morales-Ruiz/Josh-Morales-Ruiz/output/github-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Josh-Morales-Ruiz/Josh-Morales-Ruiz/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Josh-Morales-Ruiz/Josh-Morales-Ruiz/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/Josh-Morales-Ruiz/Josh-Morales-Ruiz/output/github-snake.svg" />
 </picture>
